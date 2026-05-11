@@ -1,0 +1,51 @@
+{
+  "$schema": "https://docs.anthropic.com/claude-code/plugins.json",
+  "description": "Plugins this template defers to. Install before starting work in the repo. See CLAUDE.md §1 for which skill is used at which step.",
+  "plugins": [
+    {
+      "name": "superpowers",
+      "required": true,
+      "purpose": "brainstorming, writing-plans, executing-plans, TDD, dispatching-parallel-agents, verification-before-completion, systematic-debugging"
+    },
+    {
+      "name": "gsd",
+      "required": true,
+      "purpose": "phase lifecycle (gsd-new-project, gsd-new-milestone, gsd-spec-phase, gsd-plan-phase, gsd-execute-phase, gsd-verify-work, gsd-ship)"
+    },
+    {
+      "name": "claude-mem",
+      "required": true,
+      "purpose": "memory between sessions (mem-search, make-plan, do)"
+    },
+    {
+      "name": "context-mode",
+      "required": true,
+      "purpose": "context-window protection — ctx_batch_execute / ctx_execute / ctx_search instead of raw Bash for large outputs"
+    },
+    {
+      "name": "context7",
+      "required": true,
+      "purpose": "up-to-date library docs (CLAUDE.md §5 stop-rule)"
+    },
+    {
+      "name": "reflexion",
+      "required": true,
+      "purpose": "critique after large features (CLAUDE.md §8)"
+    },
+    {
+      "name": "github",
+      "required": true,
+      "purpose": "git/gh operations from chat (CLAUDE.md §16 auto-pilot)"
+    },
+    {
+      "name": "frontend-design",
+      "required": true,
+      "purpose": "design-system generation, polished UI components, distinctive frontend code (CLAUDE.md §17 design-zone)"
+    },
+    {
+      "name": "ui-ux-pro-max",
+      "required": false,
+      "purpose": "optional: 67 styles, 96 palettes, 57 font pairings, 25 chart types — for richer UI/UX exploration when frontend-design is not enough"
+    }
+  ]
+}
