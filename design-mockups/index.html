@@ -1,0 +1,196 @@
+<!doctype html>
+<html lang="ru">
+<head>
+<meta charset="utf-8" />
+<title>Часовой маркетплейс · мокапы</title>
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;500;600&family=Inter:wght@300;400;500&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet" />
+<style>
+  :root { --bg: #FAFAF9; --text: #0F172A; --muted: #57534E; --border: #E7E5E4; --gold: #C49A3A; }
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+  body { background: var(--bg); color: var(--text); font-family: 'Inter', sans-serif; min-height: 100vh; }
+  .serif { font-family: 'Cormorant Garamond', serif; font-weight: 500; letter-spacing: -0.01em; }
+  .mono { font-family: 'JetBrains Mono', monospace; }
+  .wrap { max-width: 1180px; margin: 0 auto; padding: 80px 32px; }
+  header { display: flex; align-items: center; gap: 12px; margin-bottom: 64px; }
+  .logo {
+    width: 32px; height: 32px; background: var(--text); display: grid; place-items: center;
+  }
+  .logo::after { content: ''; width: 14px; height: 14px; border: 2px solid var(--bg); border-radius: 50%; }
+  h1 { font-family: 'Cormorant Garamond', serif; font-size: 88px; line-height: 1.02; letter-spacing: -0.02em; font-weight: 500; }
+  h1 em { font-style: normal; color: var(--gold); }
+  .subtitle { color: var(--muted); margin-top: 24px; max-width: 640px; font-size: 17px; line-height: 1.55; }
+  .meta-row {
+    display: flex; gap: 28px; align-items: center; margin-top: 36px;
+    font-family: 'JetBrains Mono', monospace; font-size: 11px; letter-spacing: 0.15em;
+    text-transform: uppercase; color: var(--muted);
+  }
+  .meta-row .dot { width: 4px; height: 4px; border-radius: 50%; background: var(--border); }
+  .grid { display: grid; grid-template-columns: 1fr 1fr 1fr; gap: 20px; margin-top: 80px; }
+  .card {
+    border: 1px solid var(--border); background: white; padding: 28px;
+    text-decoration: none; color: var(--text); display: flex; flex-direction: column; gap: 24px;
+    transition: transform .25s ease, box-shadow .25s ease, border-color .25s ease;
+    position: relative; overflow: hidden;
+  }
+  .card:hover { transform: translateY(-4px); box-shadow: 0 30px 60px -30px rgba(15,23,42,0.18); border-color: var(--text); }
+  .card .num { font-family: 'JetBrains Mono', monospace; font-size: 11px; letter-spacing: 0.2em; color: var(--muted); }
+  .card h2 { font-family: 'Cormorant Garamond', serif; font-size: 30px; font-weight: 500; line-height: 1.05; }
+  .card p { color: var(--muted); font-size: 14px; line-height: 1.6; }
+  .card .preview {
+    aspect-ratio: 16/9; background: linear-gradient(180deg, #F5F5F4 0%, #E7E5E4 100%);
+    display: grid; place-items: center; position: relative; overflow: hidden;
+  }
+  .card .preview svg { width: 56%; }
+  .card .preview .label {
+    position: absolute; top: 12px; left: 12px;
+    font-family: 'JetBrains Mono', monospace; font-size: 10px; letter-spacing: 0.18em;
+    background: rgba(15,23,42,0.85); color: var(--bg);
+    padding: 4px 8px; text-transform: uppercase;
+  }
+  .cta-row { display: flex; align-items: center; justify-content: space-between; padding-top: 16px; border-top: 1px solid var(--border); }
+  .cta { display: inline-flex; align-items: center; gap: 8px; font-size: 13px; font-weight: 500; }
+  .arrow { transition: transform .2s; }
+  .card:hover .arrow { transform: translateX(4px); }
+  .screens-list { font-size: 12px; color: var(--muted); display: flex; flex-wrap: wrap; gap: 6px 14px; }
+  .screens-list span { display: inline-flex; align-items: center; gap: 6px; }
+  .screens-list span::before { content: ''; width: 4px; height: 4px; background: var(--gold); border-radius: 50%; }
+  footer { margin-top: 120px; padding-top: 40px; border-top: 1px solid var(--border);
+    display: flex; justify-content: space-between; font-family: 'JetBrains Mono', monospace; font-size: 11px;
+    letter-spacing: 0.1em; color: var(--muted); text-transform: uppercase; }
+</style>
+</head>
+<body>
+<div class="wrap">
+  <header>
+    <div class="logo"></div>
+    <span class="serif" style="font-size: 22px;">Часовой маркетплейс</span>
+  </header>
+
+  <div class="mono" style="font-size: 11px; letter-spacing: 0.25em; color: var(--muted); margin-bottom: 24px;">
+    HI-FI МОКАПЫ · ВЕРСИЯ 0.4 · 8 МАЯ 2026
+  </div>
+  <h1>
+    Вторичный рынок часов<br/>
+    с гарантией <em>подлинности</em>.
+  </h1>
+  <p class="subtitle">
+    Два сценария дизайна для российской C2C-площадки люксовых часов: десктоп с шестью экранами по табам и мобильная версия с шестью iOS-фреймами в одной горизонтальной полосе. Все интерфейсные тексты на русском, изображения — inline SVG-плейсхолдеры.
+  </p>
+  <div class="meta-row">
+    <span>1 248 ЛОТОВ</span>
+    <span class="dot"></span>
+    <span>4-EYES МОДЕРАЦИЯ</span>
+    <span class="dot"></span>
+    <span>AI + РУЧНАЯ ВАЛИДАЦИЯ</span>
+    <span class="dot"></span>
+    <span>БЕЗ ОБРАБОТКИ ПЛАТЕЖЕЙ</span>
+  </div>
+
+  <div class="grid">
+    <a class="card" href="desktop.html">
+      <div class="preview">
+        <span class="label">DESKTOP · 1280</span>
+        <svg viewBox="0 0 200 200">
+          <circle cx="100" cy="100" r="92" fill="#0F172A" stroke="rgba(0,0,0,0.2)"/>
+          <circle cx="100" cy="100" r="78" fill="#0B1220"/>
+          <text x="100" y="78" text-anchor="middle" font-family="Cormorant Garamond" font-size="14" fill="#C49A3A" font-weight="600" letter-spacing="2">ROLEX</text>
+          <line x1="100" y1="100" x2="138" y2="78" stroke="#C49A3A" stroke-width="3" stroke-linecap="round"/>
+          <line x1="100" y1="100" x2="115" y2="50" stroke="#C49A3A" stroke-width="2" stroke-linecap="round"/>
+          <circle cx="100" cy="100" r="4" fill="#C49A3A"/>
+        </svg>
+      </div>
+      <div>
+        <div class="num">01 — ВЕБ-ВЕРСИЯ</div>
+        <h2>Десктопный<br/>маркетплейс.</h2>
+        <p style="margin-top: 12px;">Editorial-вёрстка с большими лотами, навигацией по табам сверху и тёмным режимом в шапке. Шесть экранов в одном артефакте.</p>
+      </div>
+      <div class="screens-list">
+        <span>Главная</span><span>Каталог</span><span>Карточка лота</span><span>Чат</span><span>Идентификация</span><span>Профиль</span>
+      </div>
+      <div class="cta-row">
+        <span class="mono" style="font-size: 11px; letter-spacing: 0.15em; color: var(--muted);">ВИДОВОЙ ВЬЮПОРТ 1280×</span>
+        <span class="cta">Открыть мокап <span class="arrow">→</span></span>
+      </div>
+    </a>
+
+    <a class="card" href="mobile.html">
+      <div class="preview" style="background: linear-gradient(180deg, #1F1B16 0%, #0F0D0A 100%);">
+        <span class="label">MOBILE · 6 ФРЕЙМОВ</span>
+        <div style="display: flex; gap: 8px; transform: translateY(8px);">
+          <div style="width: 60px; height: 130px; background: #000; border-radius: 14px; padding: 4px; box-shadow: 0 0 0 1px rgba(255,255,255,0.08);">
+            <div style="width:100%; height:100%; background: #FAFAF9; border-radius: 10px; padding: 4px 6px; font-family: 'Cormorant Garamond', serif; font-size: 8px; line-height: 1.05; color: #0F172A;">9:41<br/><br/><span style="color:#C49A3A;">●</span></div>
+          </div>
+          <div style="width: 60px; height: 130px; background: #000; border-radius: 14px; padding: 4px; box-shadow: 0 0 0 1px rgba(255,255,255,0.08);">
+            <div style="width:100%; height:100%; background: #FAFAF9; border-radius: 10px; display: grid; grid-template-columns: 1fr 1fr; gap: 2px; padding: 4px;">
+              <div style="background: #E7E5E4;"></div><div style="background: #E7E5E4;"></div><div style="background: #E7E5E4;"></div><div style="background: #E7E5E4;"></div>
+            </div>
+          </div>
+          <div style="width: 60px; height: 130px; background: #000; border-radius: 14px; padding: 4px; box-shadow: 0 0 0 1px rgba(255,255,255,0.08);">
+            <div style="width:100%; height:100%; background: #0F172A; border-radius: 10px; position: relative;">
+              <div style="position:absolute; bottom: 8px; left: 6px; right: 6px; background: #FAFAF9; height: 18px; border-radius: 2px;"></div>
+            </div>
+          </div>
+        </div>
+      </div>
+      <div>
+        <div class="num">02 — МОБИЛЬНАЯ ВЕРСИЯ</div>
+        <h2>Шесть экранов<br/>в одной полосе.</h2>
+        <p style="margin-top: 12px;">iOS-фреймы 390×844 на тёмной подложке для презентации. Прокрутка по горизонтали, нижний таб-бар, фиксированные CTA.</p>
+      </div>
+      <div class="screens-list">
+        <span>Главная</span><span>Каталог</span><span>Лот</span><span>Чат</span><span>Идентификация</span><span>Профиль</span>
+      </div>
+      <div class="cta-row">
+        <span class="mono" style="font-size: 11px; letter-spacing: 0.15em; color: var(--muted);">390 × 844 · iOS</span>
+        <span class="cta">Открыть мокап <span class="arrow">→</span></span>
+      </div>
+    </a>
+
+    <a class="card" href="admin.html">
+      <div class="preview" style="background: linear-gradient(180deg, #26211C 0%, #1A1714 100%);">
+        <span class="label" style="background: #C49A3A; color: #1A1714;">ADMIN · 1440</span>
+        <div style="display: flex; gap: 6px; width: 78%; transform: scale(0.94);">
+          <div style="width: 28%; background: #0F0D0A; border-radius: 2px; padding: 8px 6px;">
+            <div style="height:4px; background:#C49A3A; width:60%; margin-bottom: 8px;"></div>
+            <div style="height:3px; background:rgba(255,255,255,0.3); margin-bottom: 4px;"></div>
+            <div style="height:3px; background:rgba(255,255,255,0.18); margin-bottom: 4px;"></div>
+            <div style="height:3px; background:rgba(255,255,255,0.18); margin-bottom: 4px;"></div>
+            <div style="height:3px; background:rgba(255,255,255,0.18);"></div>
+          </div>
+          <div style="flex:1; background: #FAFAF9; border-radius: 2px; padding: 8px;">
+            <div style="font-family:'Cormorant Garamond',serif; font-size:11px; color:#0F172A; margin-bottom:6px;">Очередь модерации</div>
+            <div style="display:grid; grid-template-columns: 1fr 1fr 1fr 1fr; gap: 3px;">
+              <div style="height:18px; background:#E7E5E4;"></div>
+              <div style="height:18px; background:#E7E5E4;"></div>
+              <div style="height:18px; background:rgba(196,154,58,0.25);"></div>
+              <div style="height:18px; background:#E7E5E4;"></div>
+            </div>
+            <div style="margin-top:6px; height:2px; background:#E7E5E4;"></div>
+            <div style="margin-top:4px; height:2px; background:#E7E5E4; width:80%;"></div>
+            <div style="margin-top:4px; height:2px; background:#E7E5E4; width:60%;"></div>
+          </div>
+        </div>
+      </div>
+      <div>
+        <div class="num">03 — АДМИН-ПАНЕЛЬ</div>
+        <h2>Модерация<br/>и доверие.</h2>
+        <p style="margin-top: 12px;">Внутренний инструмент: 4-eyes очередь лотов и заявок продавцов, спорные диалоги, журнал верификаций, жалобы и база пользователей.</p>
+      </div>
+      <div class="screens-list">
+        <span>Дашборд</span><span>Очередь</span><span>Заявки</span><span>Споры</span><span>Жалобы</span><span>Пользователи</span><span>Журнал</span>
+      </div>
+      <div class="cta-row">
+        <span class="mono" style="font-size: 11px; letter-spacing: 0.15em; color: var(--muted);">INTERNAL · 1440×</span>
+        <span class="cta">Открыть мокап <span class="arrow">→</span></span>
+      </div>
+    </a>
+  </div>
+
+  <footer>
+    <span>© 2026 ЧАСОВОЙ МАРКЕТПЛЕЙС · ВНУТРЕННИЕ МОКАПЫ</span>
+    <span>v 0.4</span>
+  </footer>
+</div>
+</body>
+</html>

@@ -1,0 +1,12 @@
+[project]
+name = "ai-checker"
+version = "0.0.1"
+description = "Watch authenticity check microservice (wrapper around existing algorithm)"
+requires-python = ">=3.12"
+dependencies = [
+    "fastapi>=0.115",
+    "uvicorn[standard]>=0.32",
+    "pydantic>=2.9",
+    "python-multipart>=0.0.12",
+    "httpx>=0.27",
+]
